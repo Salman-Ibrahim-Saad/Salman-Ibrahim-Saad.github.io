@@ -1,0 +1,33 @@
+---
+title: "Research"
+---
+
+# Research
+
+My research interests lie at the intersection of optimization, logistics, infrastructure resilience, healthcare operations, and data-driven decision-making. I am interested in how mathematical models and computational tools can support better decisions under disruption, uncertainty, resource scarcity, and competing system objectives.
+
+## Risk-Informed Infrastructure and Disaster Response
+
+Disasters expose the limits of infrastructure, healthcare, and logistics systems. My research in this area studies how optimization models can support response planning when resources are limited, travel conditions are disrupted, and service needs are unevenly distributed across communities.
+
+A current focus is equity-aware ambulance dispatch after earthquakes. This work models casualty transport and hospital allocation using time-expanded optimization, survival-sensitive prioritization, hospital capacity constraints, ambulance-time budgets, and max-min equity constraints.
+
+The broader goal is to develop decision models that make operational trade-offs visible: who is served, when they are served, how limited resources are used, and how worst-case service gaps can be reduced.
+
+## Optimization and Decision Analytics
+
+A central part of my work is the use of optimization models for resource allocation, routing, scheduling, and planning problems. I am particularly interested in mixed-integer linear programming, linear programming, stochastic optimization, sensitivity analysis, and network-based formulations.
+
+My research and teaching use tools such as Python, Gurobi, CPLEX, and statistical/analytical software to formulate and solve decision problems. I view optimization not only as a computational technique, but also as a structured language for understanding system constraints, priorities, and trade-offs.
+
+## Sustainable Logistics and Electric Vehicle Routing
+
+My work in logistics includes electric vehicle routing, split delivery, partial recharging, and route planning under operational constraints. My undergraduate thesis developed MILP models for standard and split-delivery EVRP, and this line of work later developed into a conference paper on adaptive partial recharging strategies.
+
+This research connects sustainable transportation with practical routing decisions: how vehicles should serve customers, when they should recharge, and how routing policies affect delivery completion time, cost, and fleet utilization.
+
+## Data-Driven Supply Chain and Inventory Systems
+
+I am also interested in predictive-prescriptive methods for supply chain and inventory decision-making. This includes demand forecasting, graph-based learning, inventory optimization, and the integration of machine learning outputs into optimization models.
+
+One ongoing project studies how graph neural networks and mixed-integer planning can be combined for supply chain forecasting and production-distribution planning. Another project applies a data-driven newsvendor framework to retail inventory decisions using forecast-error demand estimation.

@@ -1,0 +1,22 @@
+---
+title: "CV"
+---
+
+# CV
+
+My CV summarizes my academic background, research experience, teaching experience, publications, selected projects, professional service, and technical skills.
+
+<a class="btn-academic" href="assets/cv/Salman-Ibrahim-Saad-CV.pdf" target="_blank">Download CV</a>
+
+::: {.notice-box}
+Before sharing the website publicly, use a cleaned public CV that removes phone number, full home address, passport/NID details, family details, and application-specific private information.
+:::
+
+## Selected highlights
+
+- Lecturer, Department of Industrial and Production Engineering, MIST
+- Research Collaborator, Risk-Informed Systems Engineering Lab
+- BSc in Industrial and Production Engineering, MIST
+- Research interests in optimization, logistics, healthcare operations, infrastructure resilience, and decision analytics
+- Publications and manuscripts in disaster response optimization, electric vehicle routing, and inventory optimization
+- Teaching experience in operations research, probability and statistics, and numerical analysis

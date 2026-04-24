@@ -1,0 +1,125 @@
+---
+title: "Home"
+listing: false
+---
+
+::: {.hero}
+::: {.hero-copy}
+<span class="eyebrow">Lecturer · Researcher · PhD applicant</span>
+
+# Salman Ibrahim Saad
+
+<div class="hero-subtitle">Optimization · Logistics · Resilient Systems</div>
+
+<div class="hero-role">Lecturer, Department of Industrial and Production Engineering<br>Military Institute of Science and Technology (MIST), Dhaka, Bangladesh</div>
+
+<div class="hero-text">
+I work on optimization and data-driven decision models for logistics, infrastructure resilience, disaster response, and supply chain systems.
+</div>
+
+<div class="hero-buttons">
+<a class="btn-academic" href="research.html">Research</a>
+<a class="btn-academic-outline" href="publications.html">Publications</a>
+<a class="btn-academic-outline" href="cv.html">CV</a>
+<a class="btn-academic-outline" href="contact.html">Contact</a>
+</div>
+:::
+
+::: {.profile-card}
+![](assets/images/profile.jpg){fig-alt="Professional headshot of Salman Ibrahim Saad"}
+:::
+:::
+
+## Research focus {.section-title}
+
+::: {.grid-4}
+::: {.card-academic}
+### Infrastructure Resilience
+Decision models for infrastructure systems facing disruption, uncertainty, and resource constraints.
+:::
+
+::: {.card-academic}
+### Disaster Response & Healthcare Operations
+Optimization-based planning for emergency response, ambulance dispatch, casualty transport, and equitable access to care.
+:::
+
+::: {.card-academic}
+### Optimization & Decision Analytics
+Mathematical programming, resource allocation, network design, and computational decision support for complex systems.
+:::
+
+::: {.card-academic}
+### Data-Driven Logistics & Supply Chain Systems
+Predictive-prescriptive methods for routing, inventory, forecasting, and supply chain planning.
+:::
+:::
+
+## Featured projects {.section-title}
+
+::: {.grid-3}
+::: {.card-academic .project-card}
+![](assets/images/project-ambulance.svg){fig-alt="Diagram for equity-aware ambulance dispatch project"}
+
+<div>
+
+### Equity-Aware Ambulance Dispatch after Earthquakes
+A project on post-earthquake ambulance dispatch and hospital allocation using time-expanded optimization, survival-sensitive priorities, and equity-aware service constraints.
+
+<div class="tag-row"><span class="tag">Under review</span><span class="tag">Disaster response</span><span class="tag">Healthcare operations</span></div>
+</div>
+:::
+
+::: {.card-academic .project-card}
+![](assets/images/project-evrp.svg){fig-alt="Diagram for electric vehicle routing project"}
+
+<div>
+
+### Electric Vehicle Routing with Adaptive Partial Recharging
+A logistics optimization project studying how partial recharging strategies can improve electric vehicle routing performance under delivery and charging constraints.
+
+<div class="tag-row"><span class="tag">Published / to appear</span><span class="tag">EVRP</span><span class="tag">Sustainable logistics</span></div>
+</div>
+:::
+
+::: {.card-academic .project-card}
+![](assets/images/project-supply.svg){fig-alt="Diagram for GNN and MILP supply chain project"}
+
+<div>
+
+### Data-Driven Supply Chain Forecasting and Planning
+An ongoing project integrating graph-based demand forecasting with mixed-integer planning for production and distribution decisions.
+
+<div class="tag-row"><span class="tag">Ongoing</span><span class="tag">GNN</span><span class="tag">MILP</span></div>
+</div>
+:::
+:::
+
+## Selected publications {.section-title}
+
+::: {.pub-item}
+**Himadri Sen Gupta, Salman Ibrahim Saad, Md Shoaib Mahmud, and Saptadeep Biswas.** “Equity-Aware Ambulance Dispatch after Earthquakes.” *Safety Science*, under review.
+:::
+
+::: {.pub-item}
+**Salman Ibrahim Saad, Md Shoaib Mahmud, Tania Islam Tani, Tasfia Islam Tinni, Samiha Mumtaj, and Asir Mubasshir Ishrak.** “Reducing Delivery Time in Electric VRPs through Adaptive Partial Recharging.” In *Proceedings of the 4th International Conference on Innovations in Data Analytics (ICIDA 2025)*, Springer Lecture Notes in Networks and Systems, 2025.
+:::
+
+::: {.pub-item}
+**Md Shoaib Mahmud, Salman Ibrahim Saad, and Mahmudul Hassan Miazi.** “Data-Driven Application of the Newsvendor Model for Retail Inventory Optimization Using Forecast–Error Demand Estimation.” In *Proceedings of the 8th IEOM Bangladesh International Conference on Industrial Engineering and Operations Management*, 2025.
+:::
+
+[View all publications](publications.html){.btn-academic-outline}
+
+## Teaching and mentoring {.section-title}
+
+At MIST, I teach and support courses in operations research, probability and statistics, numerical analysis, and project-based industrial engineering sessional work. My teaching emphasizes analytical modeling, structured problem-solving, and the connection between engineering methods and real operational decisions.
+
+## Lab affiliation {.section-title}
+
+::: {.contact-panel}
+**Research Collaborator**  
+Risk-Informed Systems Engineering Lab  
+Advisor / Collaborator: Dr. Himadri Sen Gupta
+
+I am affiliated with the Risk-Informed Systems Engineering Lab through research on risk-informed and equity-aware decision models for disaster response and resilient systems.
+:::

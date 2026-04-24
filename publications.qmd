@@ -1,0 +1,45 @@
+---
+title: "Publications"
+---
+
+# Publications
+
+## Journal manuscripts
+
+::: {.pub-item}
+**Himadri Sen Gupta, Salman Ibrahim Saad, Md Shoaib Mahmud, and Saptadeep Biswas.**  
+“Equity-Aware Ambulance Dispatch after Earthquakes.”  
+*Safety Science*, under review.
+:::
+
+## Conference proceedings
+
+::: {.pub-item}
+**Salman Ibrahim Saad, Md Shoaib Mahmud, Tania Islam Tani, Tasfia Islam Tinni, Samiha Mumtaj, and Asir Mubasshir Ishrak.**  
+“Reducing Delivery Time in Electric VRPs through Adaptive Partial Recharging.”  
+In *Proceedings of the 4th International Conference on Innovations in Data Analytics (ICIDA 2025)*, Springer Lecture Notes in Networks and Systems, 2025.
+:::
+
+::: {.pub-item}
+**Md Shoaib Mahmud, Salman Ibrahim Saad, and Mahmudul Hassan Miazi.**  
+“Data-Driven Application of the Newsvendor Model for Retail Inventory Optimization Using Forecast–Error Demand Estimation.”  
+In *Proceedings of the 8th IEOM Bangladesh International Conference on Industrial Engineering and Operations Management*, 2025.
+:::
+
+::: {.pub-item}
+**S. T. Alam, E. Sagor, T. Ahmed, T. Haque, M. S. Mahmud, S. I. Saad, O. Shahjahan, and M. Rubaet.**  
+“A Comparative Analysis of Assignment Problem.”  
+In *Proceedings of the 5th EAI International Conference on Big Data Innovation for Sustainable Cognitive Computing*, Springer Nature Switzerland, pp. 125–142, 2023.
+:::
+
+::: {.pub-item}
+**S. T. Alam, E. Sagor, T. Ahmed, T. Haque, M. S. Mahmud, S. I. Saad, O. Shahjahan, and M. Rubaet.**  
+“Assessment of Assignment Problem using Hungarian Method.”  
+In *Proceedings of the 1st Australian IEOM Conference*, Sydney, Australia, 2022.
+:::
+
+## Conference presentations
+
+- 4th International Conference on Innovations in Data Analytics, Kolkata, India, December 2025.
+- 5th EAI International Conference on Big Data Innovation for Sustainable Cognitive Computing, Coimbatore, India, December 2022.
+- 1st Australian Conference on IEOM, Sydney, Australia, December 2022.

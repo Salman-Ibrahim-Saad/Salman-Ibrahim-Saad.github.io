@@ -1,0 +1,66 @@
+---
+title: "Projects"
+---
+
+# Projects
+
+This page highlights selected research projects in optimization, logistics, infrastructure resilience, and data-driven decision-making.
+
+::: {.card-academic}
+## Equity-Aware Ambulance Dispatch after Earthquakes
+
+**Status:** Manuscript under review  
+**Area:** Disaster response optimization, healthcare operations, equity-aware resource allocation  
+**Role:** Co-author; implementation, sensitivity analysis, equity modeling
+
+Large-scale disasters create urgent demand for emergency medical response while simultaneously reducing transportation and healthcare capacity. This project develops an optimization framework for ambulance dispatch and hospital allocation after earthquakes.
+
+The model jointly considers survival-sensitive prioritization, geographic equity, transportation feasibility, hospital capacity, and ambulance-time budgets. The study is applied to a Shelby County earthquake scenario and evaluates trade-offs between treatment rate, minimum zone-level service, inequality, travel time, and operational tractability.
+
+This project reflects my broader interest in using optimization to support transparent, risk-informed, and equity-aware decisions in disrupted infrastructure and healthcare systems.
+
+::: {.notice-box}
+**Public note:** Summary only. Full manuscript not posted while under review.
+:::
+:::
+
+::: {.card-academic}
+## Reducing Delivery Time in Electric Vehicle Routing through Adaptive Partial Recharging
+
+**Status:** Published / to appear in conference proceedings  
+**Venue:** ICIDA 2025, Springer Lecture Notes in Networks and Systems  
+**Area:** Electric vehicle routing, sustainable logistics, heuristic optimization  
+**Role:** First author
+
+Electric vehicles introduce new routing challenges because delivery plans must account not only for customer service requirements, but also for battery capacity and charging decisions. This project studies adaptive partial recharging strategies for electric vehicle routing problems.
+
+The work develops and evaluates a routing approach that allows vehicles to recharge partially rather than always returning to full charge. This can reduce unnecessary charging time and improve delivery completion performance under certain network and time-window conditions.
+
+This project grew from my undergraduate thesis work on EVRP and reflects my interest in sustainable logistics, routing optimization, and practical decision models for transportation systems.
+:::
+
+::: {.card-academic}
+## Data-Driven Supply Chain Forecasting and Planning
+
+**Status:** Ongoing  
+**Area:** Supply chain analytics, graph neural networks, mixed-integer planning  
+**Role:** Research contributor
+
+This project studies how graph-based demand forecasting can be linked with optimization models for production and distribution planning. The goal is to build a predictive-prescriptive framework that connects demand uncertainty with downstream planning decisions.
+
+The project constructs a heterogeneous supply chain graph from operational data streams and trains a quantile graph neural network to forecast weekly product demand. These forecast quantiles are then integrated into a mixed-integer programming model for production and distribution planning.
+
+This work reflects my interest in combining machine learning and optimization to support logistics and supply chain decisions under uncertainty.
+:::
+
+::: {.card-academic}
+## Data-Driven Newsvendor Inventory Optimization
+
+**Status:** Published  
+**Area:** Inventory optimization, demand forecasting, retail analytics  
+**Role:** Co-author
+
+Inventory decisions often require balancing service levels, shortage costs, holding costs, and uncertain demand. This project applies a data-driven newsvendor model to retail inventory decisions using forecast-error demand estimation.
+
+The study uses forecast and contextual retail data to estimate demand uncertainty and compare cost-optimal inventory recommendations with observed retailer behavior. The work highlights how classical inventory models can be strengthened with modern data-driven estimation.
+:::

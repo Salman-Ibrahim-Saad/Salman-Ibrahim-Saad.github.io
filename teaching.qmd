@@ -1,0 +1,46 @@
+---
+title: "Teaching"
+---
+
+# Teaching
+
+I teach in the Department of Industrial and Production Engineering at the Military Institute of Science and Technology (MIST), where I work with undergraduate students in quantitative and analytical areas of industrial engineering.
+
+My teaching interests include operations research, probability and statistics, numerical analysis, optimization modeling, and data-driven decision-making. In sessional and project-based courses, I help students formulate optimization models, interpret analytical results, and connect computational methods with practical engineering decisions.
+
+## Teaching approach
+
+::: {.grid-3}
+::: {.card-academic}
+### Analytical clarity
+Students should understand not only how to solve a problem, but also what the model represents, what assumptions it makes, and how its results should be interpreted.
+:::
+
+::: {.card-academic}
+### Practical modeling
+I encourage students to connect classroom methods with real systems, including logistics, supply chains, healthcare operations, and resource allocation problems.
+:::
+
+::: {.card-academic}
+### Supportive mentoring
+I work with students on course selection, research interests, and project development, especially in areas related to operations analytics, supply chain systems, and optimization.
+:::
+:::
+
+## Courses and topics
+
+- Operations Research
+- Probability and Statistics
+- Numerical Analysis
+- Optimization modeling
+- Statistical analysis
+- Project-based industrial engineering sessional work
+
+## Tools used in teaching and mentoring
+
+- CPLEX
+- Python
+- Gurobi
+- SPSS
+- Minitab
+- Power BI

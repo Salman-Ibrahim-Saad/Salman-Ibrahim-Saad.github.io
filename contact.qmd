@@ -1,0 +1,21 @@
+---
+title: "Contact"
+---
+
+# Contact
+
+I welcome research conversations, academic collaboration, and PhD-related communication in areas related to optimization, logistics, resilient systems, disaster response, healthcare operations, and data-driven decision-making.
+
+::: {.contact-panel}
+**Email**  
+[salman.2000.bd@gmail.com](mailto:salman.2000.bd@gmail.com)
+
+**Profiles**  
+[Google Scholar](https://scholar.google.com/citations?user=Z2alb0AAAAAJ&hl=en)  
+[LinkedIn](https://www.linkedin.com/in/salman-ibrahim-saad/)  
+[GitHub](https://github.com/Salman-Ibrahim-Saad)  
+[Risk-Informed Systems Engineering Lab](https://www.h-gupta.com/)
+
+**Location**  
+Dhaka, Bangladesh
+:::

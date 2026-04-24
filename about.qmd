@@ -1,0 +1,36 @@
+---
+title: "About"
+---
+
+# About
+
+I am a Lecturer in the Department of Industrial and Production Engineering at the Military Institute of Science and Technology (MIST), Dhaka, Bangladesh. My academic work is centered on optimization, logistics, resilient systems, and data-driven decision-making.
+
+I completed my Bachelor of Science in Industrial and Production Engineering from MIST, where I developed a strong foundation in operations research, supply chain management, probability and statistics, numerical analysis, and optimization. My undergraduate thesis examined electric vehicle routing problems, including mixed-integer programming formulations for standard and split-delivery EVRP settings.
+
+My current research interests include stochastic optimization, healthcare operations, electric vehicle routing, supply chain management, machine learning, resource allocation, network design, infrastructure resilience, and decision analytics.
+
+As a research collaborator with the Risk-Informed Systems Engineering Lab, I have worked on equity-aware ambulance dispatch and healthcare resilience after earthquakes. This work uses optimization models to study how limited emergency response resources can be allocated under geographic, clinical, and logistical constraints.
+
+Alongside research, I teach and mentor undergraduate students in industrial engineering. My teaching focuses on helping students connect mathematical models, computational tools, and practical decision-making. I am particularly interested in guiding students toward research problems where operations research can address real systems under uncertainty.
+
+I am currently developing my research profile toward PhD opportunities in Industrial Engineering, Systems Engineering, Operations Research, and related fields, with a focus on optimization, logistics, disaster response, infrastructure resilience, and risk-informed decision-making.
+
+## Academic direction
+
+::: {.grid-3}
+::: {.card-academic}
+### Optimization
+Mathematical programming and computational models for resource allocation, routing, planning, and decision support.
+:::
+
+::: {.card-academic}
+### Logistics
+Routing, supply chain planning, healthcare operations, and inventory systems under operational constraints.
+:::
+
+::: {.card-academic}
+### Resilient systems
+Risk-informed and equity-aware models for infrastructure, disaster response, and critical service systems.
+:::
+:::

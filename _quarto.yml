@@ -1,0 +1,56 @@
+project:
+  type: website
+
+website:
+  title: "Salman Ibrahim Saad"
+  site-url: "https://salman-ibrahim-saad.github.io"
+  description: "Academic website of Salman Ibrahim Saad, Lecturer and researcher in optimization, logistics, and resilient systems."
+  navbar:
+    pinned: true
+    left:
+      - text: "About"
+        href: about.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Contact"
+        href: contact.qmd
+    right:
+      - icon: envelope
+        href: mailto:salman.2000.bd@gmail.com
+        aria-label: Email
+      - icon: linkedin
+        href: https://www.linkedin.com/in/salman-ibrahim-saad/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/Salman-Ibrahim-Saad
+        aria-label: GitHub
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=Z2alb0AAAAAJ&hl=en
+        aria-label: Google Scholar
+  page-footer:
+    left: "© Salman Ibrahim Saad"
+    right: "Built with Quarto · Hosted on GitHub Pages"
+  search: false
+  reader-mode: false
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles-dark.scss]
+    toc: false
+    page-layout: full
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+    include-in-header:
+      text: |
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
